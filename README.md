@@ -5,7 +5,7 @@ Bouira, Algeria
 
 ## About
 
-University student learning programming, currently working through
+I graduated 2.5 years ago and I'm currently working through
 [The Odin Project](https://www.theodinproject.com/). I focus on full-stack web
 development and systems administration, and I'm building an admin-only ERP for
 Algerian cash-on-delivery commerce with Next.js, React, PostgreSQL, Prisma and
