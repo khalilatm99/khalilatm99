@@ -1,10 +1,24 @@
-- 👋 Hi, I’m @khalil Atmane
-- 🌱 I’m currently learning coding at university
-- v currently enrolled to the odin project
-- to be web dev
-- 📫 How to reach me khalil.atmane99@gmail.com
+# Hi, I'm Khalil Atmane 👋
 
-<!---
-khalilatm99/khalilatm99 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Junior Systems Administrator · Junior Full Stack Web Developer**
+Bouira, Algeria
+
+## About
+
+University student learning programming, currently working through
+[The Odin Project](https://www.theodinproject.com/). I focus on full-stack web
+development and systems administration, and I'm building an admin-only ERP for
+Algerian cash-on-delivery commerce with Next.js, React, PostgreSQL, Prisma and
+TypeScript.
+
+## Tech & Tools
+
+- **Languages:** TypeScript, JavaScript, HTML/CSS
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend & data:** PostgreSQL, Prisma
+- **Systems:** Linux, Docker, Git
+
+## Contact
+
+- GitHub: [@khalilatm99](https://github.com/khalilatm99)
+- Email: [khalil.atmane99@gmail.com](mailto:khalil.atmane99@gmail.com)
